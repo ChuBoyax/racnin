@@ -28,7 +28,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('RacNin Inventory')
+            ->brandName('AB Snacks&Drinks Inventory')
             ->brandLogo(fn (): string => asset('images/logo-mark.webp'))
             ->brandLogoHeight('2.75rem')
             ->favicon(fn (): string => asset('images/favicon.png'))

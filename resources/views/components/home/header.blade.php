@@ -7,8 +7,8 @@
         <a href="#top" class="group flex items-center gap-3 rounded-full pr-2" aria-label="{{ $shop['name'] }}, back to top">
             <img src="{{ asset('images/logo-mark.webp') }}" alt="" width="44" height="44" class="size-11 rounded-full shadow-md ring-2 ring-white transition duration-700 ease-spring group-hover:rotate-[-12deg]">
             <span class="leading-none">
-                <span class="block font-display text-xl font-extrabold tracking-tight">RacNin</span>
-                <span class="block text-[10px] font-bold tracking-[0.24em] text-ink-soft uppercase">Drink Series</span>
+                <span class="block font-display text-xl font-extrabold tracking-tight">AB</span>
+                <span class="block text-[10px] font-bold tracking-[0.24em] text-ink-soft uppercase">Snacks &amp; Drinks</span>
             </span>
         </a>
 

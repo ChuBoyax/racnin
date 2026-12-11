@@ -59,7 +59,7 @@
     @endforeach
 </g>
 
-{{-- The real RacNin sticker, wrapped slightly around the cup --}}
+{{-- The shop logo sticker, wrapped slightly around the cup --}}
 <g transform="translate(100 139) scale(.92 1) translate(-100 -139)">
     <circle cx="100" cy="139" r="21.5" fill="#000000" opacity=".12" filter="url(#ra-blur)" />
     <image href="{{ $drawing->sticker() }}" x="79" y="118" width="42" height="42" />

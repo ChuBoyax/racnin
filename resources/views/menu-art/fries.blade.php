@@ -1,4 +1,4 @@
-{{-- Flavored fries in a RacNin carton. --}}
+{{-- Flavored fries in a shop carton. --}}
 <ellipse cx="102" cy="207" rx="62" ry="10" fill="url(#ra-shadow)" />
 @foreach ([[60, 58, 82, -10], [130, 62, 76, 14], [74, 42, 92, -5], [118, 48, 86, 10], [88, 30, 98, 1], [104, 36, 94, 6], [82, 54, 84, -15], [98, 50, 86, 12], [112, 44, 90, -3]] as [$x, $y, $height, $angle])
     <g transform="rotate({{ $angle }} {{ $x + 5.5 }} {{ $y + $height / 2 }})">

@@ -24,7 +24,7 @@
                     Your story,<br>
                     <span class="font-serif font-normal text-brand italic">four sips</span> long.
                 </h2>
-                <p class="mt-6 max-w-sm text-lg text-ink-soft">From base to bite to pickup, this is how ordering at RacNin works.</p>
+                <p class="mt-6 max-w-sm text-lg text-ink-soft">From base to bite to pickup, this is how ordering at AB Snacks&amp;Drinks works.</p>
                 <p class="mt-8 flex items-center gap-2 text-sm font-bold">
                     Scroll
                     <x-site-icon name="arrow-right" class="size-4 animate-pulse" />

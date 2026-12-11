@@ -60,7 +60,7 @@
             <div class="pointer-events-none absolute top-5 right-5 flex items-center gap-3 rounded-full bg-cream py-2 pr-5 pl-2 shadow-xl ring-1 ring-ink/10">
                 <img src="{{ asset('images/logo-mark.webp') }}" alt="" width="40" height="40" loading="lazy" class="size-10 rounded-full">
                 <div class="leading-tight">
-                    <p class="text-sm font-extrabold">RacNin</p>
+                    <p class="text-sm font-extrabold">{{ $shop['name'] }}</p>
                     <p class="text-xs text-ink-soft">{{ $address['landmark'] }}</p>
                 </div>
             </div>

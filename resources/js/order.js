@@ -204,7 +204,7 @@ export function initOrder({ cart, items, shop }) {
         const notes = data.get('notes').trim();
 
         const text = [
-            `RacNin order ${code}`,
+            `AB Snacks&Drinks order ${code}`,
             '',
             ...lines.map((line) => `${line.qty} × ${describe(line)} · ${peso(line.total)}`),
             '',

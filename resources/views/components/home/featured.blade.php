@@ -11,7 +11,7 @@
         <div data-reveal>
             <p class="eyebrow">
                 <span class="rounded-full bg-ink px-3 py-1 tracking-[0.18em] text-cream">New</span>
-                On the RacNin menu
+                On the AB menu
             </p>
             <h2 id="featured-title" class="mt-6 font-display text-[clamp(3.8rem,11vw,9rem)] leading-[0.8] font-extrabold tracking-[-0.05em] uppercase">
                 <span class="feature-line block font-serif text-[0.62em] font-normal tracking-[-0.02em] text-cream normal-case italic">Ultimate</span>

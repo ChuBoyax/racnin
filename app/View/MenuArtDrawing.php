@@ -81,7 +81,7 @@ class MenuArtDrawing
     }
 
     /**
-     * The RacNin sticker as a data URI. An SVG shown as an image can't load
+     * The shop logo sticker as a data URI. An SVG shown as an image can't load
      * other files, so the sticker travels inside every drawing that has one.
      */
     public function sticker(): string

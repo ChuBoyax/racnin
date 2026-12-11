@@ -22,7 +22,7 @@ class ExportStaticSiteTest extends TestCase
 
         $html = File::get(base_path(self::OUTPUT.'/index.html'));
 
-        $this->assertStringContainsString(config('racnin.shop.name'), $html);
+        $this->assertStringContainsString(e(config('racnin.shop.name')), $html);
         $this->assertStringContainsString('src="/images/logo-mark.webp"', $html);
         $this->assertMatchesRegularExpression('#href="/build/assets/app-[^"]+\.css"#', $html);
         $this->assertStringNotContainsString('static-export', $html);

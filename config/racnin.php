@@ -33,7 +33,7 @@ return [
     */
 
     'shop' => [
-        'name' => 'RacNin Drink Series',
+        'name' => 'AB Snacks&Drinks',
         'tagline' => 'Drink Your Own Story',
         'callout' => 'Dalikyat na!',
         'motto' => 'Sarap na, sulit pa!',
@@ -196,7 +196,7 @@ return [
         'caramel-frappe' => [
             'name' => 'Caramel Frappe',
             'category' => 'frappe',
-            'description' => 'The cup on our logo. Blended caramel, whipped cream, extra drizzle.',
+            'description' => 'Our signature cup. Blended caramel, whipped cream, extra drizzle.',
             'options' => $sizes(49, 59),
             'badges' => ['signature'],
             'tint' => '#ee7f1a',

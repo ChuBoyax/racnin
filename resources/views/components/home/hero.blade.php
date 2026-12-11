@@ -25,14 +25,8 @@
     --}}
     <div class="mx-auto grid max-w-7xl px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-x-10">
         <div class="hero-copy lg:col-start-1 lg:row-start-1 lg:self-end">
-            <a href="#featured" class="group inline-flex items-center gap-2 rounded-full bg-white/80 py-1.5 pr-4 pl-1.5 text-sm font-semibold ring-1 ring-ink/10 transition hover:ring-ink/25 max-md:hidden">
-                <span class="rounded-full bg-ink px-2.5 py-1 text-xs font-bold text-cream">New</span>
-                Lumpia Silog just dropped
-                <x-site-icon name="arrow-right" class="size-4 transition group-hover:translate-x-0.5" />
-            </a>
-
             {{-- Phones keep the headline on one line: it is 9× its font size wide, so the size follows the screen width --}}
-            <h1 class="mt-8 font-display text-[clamp(3.4rem,9.5vw,7.8rem)] leading-[0.86] font-extrabold tracking-[-0.045em] max-md:mt-0 max-md:text-center max-md:text-[clamp(1.5rem,calc((100vw_-_2.5rem)/9.4),3.75rem)]">
+            <h1 class="font-display text-[clamp(3.4rem,9.5vw,7.8rem)] leading-[0.86] font-extrabold tracking-[-0.045em] max-md:mt-0 max-md:text-center max-md:text-[clamp(1.5rem,calc((100vw_-_2.5rem)/9.4),3.75rem)]">
                 <span class="hero-line block max-md:inline-block">Drink your</span>
                 <span class="hero-line block max-md:inline-block">
                     own
@@ -69,7 +63,7 @@
                 </div>
             </div>
 
-            <img src="{{ asset('images/logo-mark.webp') }}" alt="{{ $shop['name'] }} logo: a frappe with a raccoon on the cup and the words Drink Your Own Story" width="512" height="512" fetchpriority="high"
+            <img src="{{ asset('images/logo-mark.webp') }}" alt="{{ $shop['name'] }} logo" width="512" height="512" fetchpriority="high"
                 class="hero-badge absolute inset-[13%] size-[74%] rounded-full shadow-[0_40px_80px_-30px_rgb(31_21_16/0.55)]">
 
             @foreach ($floats as $float)
